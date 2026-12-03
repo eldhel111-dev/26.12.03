@@ -27,7 +27,7 @@ if (age >= 65) {
   ageGroup = "청소년";
   baseFee = 40000;
 }
-// if문법을 두개썻는데 하나로 줄어듬
+// if 문법을 두개썻는데 하나로 줄어듬
 console.log(`구분: ${ageGroup} / 기본요금: ${baseFee}`);
 
 // 수영기초 주말반 · 회원 → 월 수강료 35500원
@@ -37,7 +37,7 @@ let isWeekend = "평일";
 switch (day) {
   case "토":
   case "일":
-    // 강사님은 할인율을 0.1로 표시했으나 내 방법이 더 좋아보밍
+    // 강사님은 할인율을 0.1로 표시했으나 내 방법이 더 좋아보임
     fee = baseFee + 5000 - (isMember ? (baseFee + 5000) * 0.1 : 0);
     isWeekend = "주말";
     break;
@@ -53,3 +53,5 @@ fee -= fee - (isWeekend && hasCoupon) ? 5000 : 0;
 console.log(
   `${course} ${isWeekend}반 · ${isMember ? "회원" : 비회원} → 월 수강료 ${fee}원`,
 );
+
+// 느낀점 -=의 발견과 age라는 공통주제로 묶은 게 더 보기 편했다 내 코드는 보기 어려운 방면 강사님이 한건 보기 쉬웠다
